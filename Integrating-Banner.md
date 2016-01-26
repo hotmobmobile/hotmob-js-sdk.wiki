@@ -51,11 +51,11 @@ When this function call, SDK will start the Request and Draw The Banner
 
 # Definition of Callback Features
 
-[defineBeforeAdShowCallback(function)](#definebeforeadshowcallback-function) - This function will be called before send ads request.
+[defineBeforeAdShowCallback(function)](#definebeforeadshowcallbackfunction) - This function will be called before send ads request.
 
-[defineAfterAdShowCallback(function)](#defineafteradshowcallback-function) - This function will be called when there is a banner ads data returns.
+[defineAfterAdShowCallback(function)](#defineafteradshowcallbackfunction) - This function will be called when there is a banner ads data returns.
 
-[defineOnNoAdCallback(function)](#defineonnoadcallback-function) - This function will be called when there is no banner ads data returns.
+[defineOnNoAdCallback(function)](#defineonnoadcallbackfunction) - This function will be called when there is no banner ads data returns.
 
 # Definition of Additional Features
 
