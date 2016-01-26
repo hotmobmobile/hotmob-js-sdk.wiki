@@ -46,33 +46,33 @@ When this function call, SDK will start the Request and Draw The Popup
 
 # Definition of Callback Features
 
-* [defineBeforeAdShowCallback(function)](#definebeforeadshowcallback-function) - This function will be called before send ads request.
+* [defineBeforeAdShowCallback(function)](#definebeforeadshowcallbackfunction) - This function will be called before send ads request.
 
-* [defineAfterAdShowCallback(function)](#defineafteradshowcallback-function) - This function will be called when there is a popup ads data returns.
+* [defineAfterAdShowCallback(function)](#defineafteradshowcallbackfunction) - This function will be called when there is a popup ads data returns.
 
-* [defineOnNoAdCallback(function)](#defineonnoadcallback-function) - This function will be called when there is no popup ads data returns.
+* [defineOnNoAdCallback(function)](#defineonnoadcallbackfunction) - This function will be called when there is no popup ads data returns.
 
-* [defineOnAdCloseCallback(function)](#defineonadclosecallback-function) - This function will be called when user click close button of the popup.
+* [defineOnAdCloseCallback(function)](#defineonadclosecallbackfunction) - This function will be called when user click close button of the popup.
 
 # Definition of Additional Features
 
-* [isSmartBanner(boolean bool,Int width)](#issmartbanner-boolean-bool-int-width) - set the Popup type between [Fix Popup and Smart Popup](Fix-vs-Smart-vs-Responsive-Banners). [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/popup/html/hm_javascript_4_0_html_dynamic_popup.html)
+* [isSmartBanner(boolean bool,Int width)](#issmartbannerboolean-boolint-width) - set the Popup type between [Fix Popup and Smart Popup](Fix-vs-Smart-vs-Responsive-Banners). [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/popup/html/hm_javascript_4_0_html_dynamic_popup.html)
 
-* [setSmartBannerMaxWidth(Int width)](#setsmartbannermaxwidth-int-width) - set Popup Maximum Size for Smart Resize. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/popup/features/hm_javascript_4_0_320x320_smart_with_maxwidth.html)
+* [setSmartBannerMaxWidth(Int width)](#setsmartbannermaxwidthint-width) - set Popup Maximum Size for Smart Resize. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/popup/features/hm_javascript_4_0_320x320_smart_with_maxwidth.html)
 
-* [stopAllBannerWhenPopupShow(boolean bool)](#stopallbannerwhenpopupshow-boolean-bool) - set all Banner stop when popup show. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/popup/features/hm_javascript_4_0_320x460_stopBanner.html)
+* [stopAllBannerWhenPopupShow(boolean bool)](#stopallbannerwhenpopupshowboolean-bool) - set all Banner stop when popup show. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/popup/features/hm_javascript_4_0_320x460_stopBanner.html)
 
-* [setBackGroundOpacity(Int opacity)](#setbackgroundopacity-int-opacity) - set Popup Background Opacity.
+* [setBackGroundOpacity(Int opacity)](#setbackgroundopacityint-opacity) - set Popup Background Opacity.
 
-* [setBackGroundColor(string color)](#setbackgroundcolor-string-color) - set Popup Background Color.
+* [setBackGroundColor(string color)](#setbackgroundcolorstring-color) - set Popup Background Color.
 
-* [setZIndex(Int zIndex)](#setzindex-int-zindex) - set z-index layer for the Popup. 
+* [setZIndex(Int zIndex)](#setzindexint-zindex) - set z-index layer for the Popup. 
 
-* [setColdFreq(Int times)](#setcoldfreq-int-times) - set Cold Down Frequency by number of visit times. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/popup/features/hm_javascript_4_0_320x460_coldfreq.html)
+* [setColdFreq(Int times)](#setcoldfreqint-times) - set Cold Down Frequency by number of visit times. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/popup/features/hm_javascript_4_0_320x460_coldfreq.html)
 
-* [setColdTimeSeconds(Int seconds)](#setcoldtimeseconds-int-seconds) - set Cold Down Frequency by seconds. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/popup/features/hm_javascript_4_0_320x460_coldtimesecond.html)
+* [setColdTimeSeconds(Int seconds)](#setcoldtimesecondsint-seconds) - set Cold Down Frequency by seconds. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/popup/features/hm_javascript_4_0_320x460_coldtimesecond.html)
 
-* [stopPopupStyleClassInjection(boolean bool)](#stoppopupstyleclassinjection-boolean-bool) - set to not inject Style class on website `<body>` when popup show.
+* [stopPopupStyleClassInjection(boolean bool)](#stoppopupstyleclassinjectionboolean-bool) - set to not inject Style class on website `<body>` when popup show.
 
 ## Callback Features
 
