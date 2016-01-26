@@ -1,3 +1,7 @@
+# Content
+
+* [Home](Home)
+
 # Getting Started
 
 * [Base Integration](Base-Integrating-Hotmob-JavaScript-SDK)
