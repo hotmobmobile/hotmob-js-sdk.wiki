@@ -45,23 +45,23 @@ When this function call, SDK will start the Request and Draw The Bottom Banner
 
 # Definition of Callback Features
 
-[defineBeforeAdShowCallback(function)](#definebeforeadshowcallback-function) - This function will be called before send ads request.
+[defineBeforeAdShowCallback(function)](#definebeforeadshowcallbackfunction) - This function will be called before send ads request.
 
-[defineAfterAdShowCallback(function)](#defineafteradshowcallback-function) - This function will be called when there is a Bottom Banner ads data returns.
+[defineAfterAdShowCallback(function)](#defineafteradshowcallbackfunction) - This function will be called when there is a Bottom Banner ads data returns.
 
-[defineOnNoAdCallback(function)](#defineonnoadcallback-function) - This function will be called when there is no Bottom Banner ads data returns.
+[defineOnNoAdCallback(function)](#defineonnoadcallbackfunction) - This function will be called when there is no Bottom Banner ads data returns.
 
 # Definition of Additional Features
 
-[isSmartBanner(boolean bool,Int width)](#issmartbanner-boolean-bool-int-width) - set the Bottom Banner type between [Fix Banner and Smart Banner](Fix-vs-Smart-vs-Responsive-Banners#fix-banner). 
+[isSmartBanner(boolean bool,Int width)](#issmartbannerboolean-boolint-width) - set the Bottom Banner type between [Fix Banner and Smart Banner](Fix-vs-Smart-vs-Responsive-Banners#fix-banner). 
 
-[setSmartBannerMaxWidth(Int width)](#setsmartbannermaxwidth-int-width) - set Bottom Banner Maximum Size for Smart Resize. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/bottombanner/image/hm_javascript_4_0_image_dynamic.html)
+[setSmartBannerMaxWidth(Int width)](#setsmartbannermaxwidthint-width) - set Bottom Banner Maximum Size for Smart Resize. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/bottombanner/image/hm_javascript_4_0_image_dynamic.html)
 
-[setZIndex(Int zIndex)](#setzindex-int-zindex) - set z-index layer for the Bottom Banner. 
+[setZIndex(Int zIndex)](#setzindexint-zindex) - set z-index layer for the Bottom Banner. 
 
-[setColdFreq(Int times)](#setcoldfreq-int-times) - set Cold Down Frequency by number of visit times.
+[setColdFreq(Int times)](#setcoldfreqint-times) - set Cold Down Frequency by number of visit times.
 
-[setColdTimeSeconds(Int seconds)](#setcoldtimeseconds-int-seconds) - set Cold Down Frequency by seconds.
+[setColdTimeSeconds(Int seconds)](#setcoldtimesecondsint-seconds) - set Cold Down Frequency by seconds.
 
 ## Callback Features
 
