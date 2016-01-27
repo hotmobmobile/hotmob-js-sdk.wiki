@@ -25,3 +25,14 @@
 3.) For Define and Display Popup Ads, Click [Here](Integrating-Popup)
 
 4.) For Define and Display Bottom Banner Ads, Click [Here](Integrating-Bottom-Banner)
+
+#Site Requirements
+
+Every site developers should ensure that the Hotmob Banner and Popup must match the following requirements:
+
+1.) A correct ad code should be used in every Hotmob Banner / Popup.
+2.) Banner should be reloaded for the following situations:
+ * Changing page
+ * Refresh the page in any ways
+3.) Avoiding calling the same banner or popup ad code repeatly in a very short time range.
+4.) When changing page or tags, the old banner must be removed / destroyed completely after page transition animation is finished.
