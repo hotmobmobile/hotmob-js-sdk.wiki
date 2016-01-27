@@ -26,7 +26,7 @@
 
 4.) For Define and Display Bottom Banner Ads, Click [Here](Integrating-Bottom-Banner)
 
-#Site Requirements
+#Ad Space Base Requirements
 
 Every site developers should ensure that the Hotmob Banner and Popup must match the following requirements:
 
