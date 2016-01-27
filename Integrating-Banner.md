@@ -59,7 +59,7 @@ When this function call, SDK will start the Request and Draw The Banner
 
 # Definition of Additional Features
 
-[isSmartBanner(boolean bool,Int width)](#issmartbannerboolean-boolint-width) - set the Banner type between [Fix Banner and Smart Banner](Fix-vs-Smart-vs-Responsive-Banners#fix-banner). <font color='green'>[Example]</font>(http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/banner/image/hm_javascript_4_0_image_dynamic.html)
+[isSmartBanner(boolean bool,Int width)](#issmartbannerboolean-boolint-width) - set the Banner type between [Fix Banner and Smart Banner](Fix-vs-Smart-vs-Responsive-Banners#fix-banner). <font color='green'>[Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/banner/image/hm_javascript_4_0_image_dynamic.html)</font>
 
 [setSmartBannerMaxWidth(Int width)](#setsmartbannermaxwidthint-width) - set Banner Maximum Size for Smart Resize. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/banner/features/hm_javascript_4_0_dynamic_smart_with_maxwidth.html)
 
