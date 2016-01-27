@@ -47,7 +47,7 @@ The `'ad_code_provided_by_hot_mob'` and `'div-hotmob-ad-provide_by_hot_mob-0'` w
 When this function call, SDK will start the Request and Draw The Banner
 
 # SDK Flow
-![SDK_Base_Flow_Diagram](http://gitlab.hk.gtomato.com/Hotmob-SDK/js-sdk-v4/uploads/b7ee1e06cb11951d599d9dc9ebbabbfb/SDK_Base_Flow_Diagram.png)
+![SDK_Base_Flow_Diagram](http://download.hot-mob.com/SDK%20Base%20Flow%20Diagram.png)
 
 # Definition of Callback Features
 
