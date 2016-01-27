@@ -19,7 +19,7 @@
 </script>
 ```
 
-# Define and Display
+# What’s next?
 2.) For Define and Display Banner Ads, Click [Here](Integrating-Banner)
 
 3.) For Define and Display Popup Ads, Click [Here](Integrating-Popup)
