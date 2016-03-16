@@ -197,3 +197,27 @@ hotmob_tag.cmd.push(function() {
 });
 </script>
 ```
+
+### `setColdTimeSeconds(Int seconds)` 
+- set Cold Down Frequency by seconds. if set 60 , there will be show on first time. After that, the banner would not calling any request on next 1 minutes.
+
+```html
+<script type='text/javascript'>
+hotmob_tag.cmd.push(function() {
+        hotmob_tag.define('ad_code_provided_by_hot_mob', [[320, 50],[320,100]] ,'banner','div-hotmob-ad-provide_by_hot_mob-0');
+        hotmob_tag.features.setColdTimeSeconds(60); // Banner set Cold Frequency  by seconds
+});
+</script>
+```
+
+### `setStopCallingOnOSs(String[] deviceOSs)` 
+- set the Ads Calling Stop on different Device OS, Allow `android,blackberry,ios,opera,iemobile,windows,macos,unix,linux,other`
+
+```html
+<script type='text/javascript'>
+hotmob_tag.cmd.push(function() {
+        hotmob_tag.define('ad_code_provided_by_hot_mob', [[320, 50],[320,100]] ,'banner','div-hotmob-ad-provide_by_hot_mob-0');
+        hotmob_tag.features.setStopCallingOnOSs(['ios']); //android,blackberry,ios,opera,iemobile,windows,macos,unix,linux,other
+});
+</script>
+```
