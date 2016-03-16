@@ -192,3 +192,15 @@ hotmob_tag.cmd.push(function() {
 });
 </script>
 ```
+
+### `setStopCallingOnOSs(String[] deviceOSs)` 
+- set the Ads Calling Stop on different Device OS, Allow `android,blackberry,ios,opera,iemobile,windows,macos,unix,linux,other`
+
+```html
+<script type='text/javascript'>
+hotmob_tag.cmd.push(function() {
+        hotmob_tag.define('ad_code_provided_by_hot_mob', [[320, 50],[320,100]] ,'bottombanner','div-hotmob-ad-provide_by_hot_mob-0');
+        hotmob_tag.features.setStopCallingOnOSs(['android','windows']); //android,blackberry,ios,opera,iemobile,windows,macos,unix,linux,other
+});
+</script>
+```
