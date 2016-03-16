@@ -74,6 +74,8 @@ When this function call, SDK will start the Request and Draw The Popup
 
 * [stopPopupStyleClassInjection(boolean bool)](#stoppopupstyleclassinjectionboolean-bool) - set to not inject Style class on website `<body>` when popup show.
 
+* [setStopCallingOnOSs(String[] deviceOSs)](#setstopcallingonossstring-deviceoss) - set the Ads Calling Stop on different Device OS
+
 ## Callback Features
 
 ### `defineBeforeAdShowCallback(function)`
