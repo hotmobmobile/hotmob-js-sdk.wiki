@@ -63,6 +63,9 @@ When this function call, SDK will start the Request and Draw The Bottom Banner
 
 [setColdTimeSeconds(Int seconds)](#setcoldtimesecondsint-seconds) - set Cold Down Frequency by seconds.
 
+[setStopCallingOnOSs(String[] deviceOSs)](#setstopcallingonossstring-deviceoss) - set the Ads Calling Stop on different 
+
+Device OS
 ## Callback Features
 
 
