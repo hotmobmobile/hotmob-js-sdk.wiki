@@ -29,3 +29,6 @@ After Integrated JavaScript SDK [base integration](Base-Integrating-Hotmob-JavaS
 	<!-- you website content ... -->
 </body>
 ```
+
+## Callback Features and Additional Features
+The Features are same with Banner Integration, Please click here to check [Callback Features] and [Additional Features]
