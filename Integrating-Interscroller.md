@@ -1,5 +1,5 @@
-# Interscrollers Banner Integration
-This document describes the detail process of integrating the Hotmob Banner Ads into your Website.
+# Interscroller Integration
+This document describes the detail process of integrating the Hotmob Interscroller Ads into your Website.
 
 # Prerequisites
 * Integrated Hotmob JavaScript SDK into your website. Click [Here](Base-Integrating-Hotmob-JavaScript-SDK) if you have not to do the base integration.
