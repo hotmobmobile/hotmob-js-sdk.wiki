@@ -31,5 +31,5 @@ After Integrated JavaScript SDK [base integration](Base-Integrating-Hotmob-JavaS
 ```
 
 ## Callback Features and Additional Features
-The features are same with Banner Integration,
+The Definition of Callback and Additional features are same with Normal [Banner](Integrating-Banner),
 Please click [Callback Features](Integrating-Banner#definition-of-callback-features) and [Additional Features](Integrating-Banner#definition-of-additional-features) for the Detail of Features Definition
