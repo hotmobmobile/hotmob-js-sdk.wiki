@@ -15,7 +15,7 @@
 # Integrating the Hotmob SDK
 
 * [Integrating Banner](Integrating-Banner)
- * [Integrating Interscrollers](Integrating-Interscrollers)
+ * [Integrating Interscrollers(Integrating-Interscroller)
 * [Integrating Popup](Integrating-Popup)
 * [Integrating Bottom Banner](Integrating-Bottom-Banner)
 
