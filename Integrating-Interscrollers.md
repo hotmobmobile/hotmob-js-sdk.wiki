@@ -1,4 +1,4 @@
-# Banner Integration
+# Interscrollers Banner Integration
 This document describes the detail process of integrating the Hotmob Banner Ads into your Website.
 
 # Prerequisites
@@ -13,6 +13,7 @@ After Integrated JavaScript SDK [base integration](Base-Integrating-Hotmob-JavaS
 	<script type='text/javascript'>
 	hotmob_tag.cmd.push(function() {
 		hotmob_tag.define('ad_code_provided_by_hot_mob', [[320, 50],[320,100]] ,'banner','div-hotmob-ad-provide_by_hot_mob-0');	
+		hotmob_tag.features.setStopCallingOnOSs(['android','windows']);
 	});
 	</script>
 </head>
