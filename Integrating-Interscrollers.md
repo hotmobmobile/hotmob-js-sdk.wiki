@@ -19,7 +19,7 @@ After Integrated JavaScript SDK [base integration](Base-Integrating-Hotmob-JavaS
 </head>
 <body>
 	<!-- you website content ... -->
-	<div id='div-hotmob-ad-provide_by_hot_mob-0' style='height:50px; width:320px;'>
+	<div id='div-hotmob-ad-provide_by_hot_mob-0' style='height:1px; width:320px;'>
 		<script type='text/javascript'>
 			hotmob_tag.cmd.push(function() { 
 				hotmob_tag.display('div-hotmob-ad-provide_by_hot_mob-0'); 
