@@ -19,7 +19,7 @@
 </script>
 ```
 # Debug Mode
-We suggest turn on the debug mode on the first implementation. Hotmob Tech Team will be more easy to know your integration Problem if there have any.
+We suggest turn on the debug mode for the first implementation. Hotmob Tech Team will be more easy to know your integration Problem if there have any.
 
 You can follow the below setting to turn off the debug mode:
 ```html
