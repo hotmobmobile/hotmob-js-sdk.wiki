@@ -4,4 +4,4 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 # Prerequisites
 * Integrated Hotmob JavaScript SDK into your website. Click [Here](Base-Integrating-Hotmob-JavaScript-SDK) if you have not to do the base integration.
 * Please contact Hotmob to obtain corresponding `Ad Code` and `Div Id` for your integration.
-* Integrated Definition and Display of Hotmob Banner. Click [Here](Integrating-Banner#tag-definition-and-display) if you have not to do the base integration.
+* Integrated Definition and Display of Hotmob Banner. Click [Here](Integrating-Banner#tag-definition-and-display) if you have not to do the Banner integration.
