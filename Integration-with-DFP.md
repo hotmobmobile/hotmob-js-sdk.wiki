@@ -11,7 +11,7 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 * Please contact Hotmob to obtain corresponding `Ad Code` and `Div Id` for your integration.
 
 # Supported Waterflow
-
+![Waterflow](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/Google%20DFP%20Hotmob%20SDK%20Integration.jpg)
 
 
 
