@@ -30,5 +30,6 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 ![Waterflow](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/Google%20DFP%20Hotmob%20SDK%20Integration.jpg)
 
 
-
-
+# Demo & Source
+Integration Sample:
+!You can download the [source](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/example/mobile_dfp_hotmob_integration.html) and visit the demo of it for knowing more about DFP and Hotmob SDK Integration
