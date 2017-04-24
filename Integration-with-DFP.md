@@ -32,4 +32,4 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 
 # Demo & Source
 Integration Sample:
-!You can download the [source](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/example/mobile_dfp_hotmob_integration.html) and visit the demo of it for knowing more about DFP and Hotmob SDK Integration
+!You can download the [source](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/example/mobile_dfp_hotmob_integration.html) and visit the [demo](https://goo.gl/Y7K71Z) of it for knowing more about DFP and Hotmob SDK Integration
