@@ -29,6 +29,10 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 # Supported Waterflow
 ![Waterflow](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/Google%20DFP%20Hotmob%20SDK%20Integration.jpg)
 
+# Request Hotmob Ads by DFP
+1. Create Line Item in your order, which order should share the same Ad unit of your site with other DFP line items.
+2. Set Inventory sizes, which should follow line item of your site or provided the size by Hotmob
+3. Set Type, Shall only set to Network or Sponsorship, Depen
 
 # Demo & Source
 You can download [source](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/example/mobile_dfp_hotmob_integration.html) and visit [demo](https://goo.gl/Y7K71Z) of it for knowing more information about DFP and Hotmob SDK Integration
