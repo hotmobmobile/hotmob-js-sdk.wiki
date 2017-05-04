@@ -36,11 +36,11 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 3. Set Type and Goal % of remaining impressions, Shall only set to Network or Sponsorship, depends on another line item on your site. 
 4. Set Start time and End time, We suggest start immediately and unlimited end time.
 5. Add a New Custom Creative.
-6. Paste below code to DFP Code snippet:
+6. Paste below code to DFP Code snippet and change the ad code:
 ```html
 <script type='text/javascript'>
 		window.parent.hotmob_tag.cmd.push(function() { 
-			window.parent.hotmob_tag.display('div-hotmob-ad-hm_javascript_4_0_DFP_demo_300x250-0'); 
+			window.parent.hotmob_tag.display('div-hotmob-ad-provide_by_hot_mob-0'); 
 		});
 </script>
 ```
