@@ -35,7 +35,7 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 2. Set Inventory sizes, which should follow line item of your site or provided the size by Hotmob.
 3. Set Type and Goal % of remaining impressions, Shall only set to Network or Sponsorship, depends on another line item on your site. 
 4. Set Start time and End time, We suggest start immediately and unlimited end time.
-5. Add a New Custom Creative.
+5. Add a New Custom Creative in the Line Item you created.
 6. Paste below code to DFP Code snippet and change the ad code:
 ```html
 <script type='text/javascript'>
