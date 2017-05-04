@@ -31,8 +31,9 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 
 # Request Hotmob Ads by DFP
 1. Create Line Item in your order, which order should share the same Ad unit of your site with other DFP line items.
-2. Set Inventory sizes, which should follow line item of your site or provided the size by Hotmob
-3. Set Type, Shall only set to Network or Sponsorship, Depen
+2. Set Inventory sizes, which should follow line item of your site or provided the size by Hotmob.
+3. Set Type and Goal % of remaining impressions, Shall only set to Network or Sponsorship, depends on another line item on your site. 
+4. Set Start time and End time, We suggest start immediately and unlimited end time.
 
 # Demo & Source
 You can download [source](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/example/mobile_dfp_hotmob_integration.html) and visit [demo](https://goo.gl/Y7K71Z) of it for knowing more information about DFP and Hotmob SDK Integration
