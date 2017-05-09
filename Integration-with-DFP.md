@@ -32,23 +32,23 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 # Request Hotmob Ads by DFP
 ### Create Order, Line Item and Creative
 1. Create Order and finish detail
-[order-add](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/order-add.jpg)
-[order-set](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/order-set.jpg)
+![order-add](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/order-add.jpg)
+![order-set](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/order-set.jpg)
 
 2. Create Line Item in your Order
-[line-item-add](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/line-item-add.jpg)
+![line-item-add](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/line-item-add.jpg)
 
 3. Set Inventory sizes, which should follow line item of your site or provided the size by Hotmob.
 4. Set Type and Goal % of remaining impressions, Shall only set to Network or Sponsorship, depends on another line item on your site. 
 5. Set Start time and End time, We suggest start immediately and unlimited end time.
-[line-item-set](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/line-item-set.jpg)
+![line-item-set](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/line-item-set.jpg)
 
 6. Set Targeting for this Line Item, which Item should share the same inventory of your site with other DFP line items. You also can target to ad units, placements, your network’s inventory or both.
-[line-item-set-ad-unit](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/line-item-set-ad-unit.jpg)
+![line-item-set-ad-unit](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/line-item-set-ad-unit.jpg)
 
 7. Add a New Custom Creative in the Line Item you created.
-[creative-add](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-add.jpg)
-[creative-add-custom](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-add-custom.jpg)
+![creative-add](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-add.jpg)
+![creative-add-custom](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-add-custom.jpg)
 
 8. Paste below code to DFP Code snippet and change the ad code:
 ```html
@@ -83,7 +83,7 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 ```
 9. Complete Name & Other Detail
 10. Set this creative not serve into a SafeFrame.
-[creative-set](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-set.jpg)
+![creative-set](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-set.jpg)
 
 11. SAVE Creative.
 
