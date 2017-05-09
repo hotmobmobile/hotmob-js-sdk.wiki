@@ -51,14 +51,16 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 ![creative-add-custom](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-add-custom.jpg)
 
 8. Paste below code to DFP Code snippet and change the ad code:
+Change `adcode` and `divId`, which shall be provided by Hotmob.
+
 ```html
 <script type='text/javascript'>
 
 	var hotmob_tag = window.parent.hotmob_tag || {};
 	hotmob_tag.cmd = hotmob_tag.cmd || [];
   
-	var adCode = 'hm_javascript_4_0_DFP_demo_300x250_3rd_Sponsorship';
-	var divId = 'div-hotmob-ad-hm_javascript_4_0_DFP_demo_300x250_3rd_Sponsorship-0';
+	var adCode = 'adcode';
+	var divId = 'div-hotmob-ad-adcode-0';
 	
 	var thisIframe = window.frameElement;
 	var hmDiv = document.createElement('div');
