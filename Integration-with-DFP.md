@@ -35,27 +35,35 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 ![order-add](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/order-add.jpg)
 ![order-set](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/order-set.jpg)
 
+
+
 2. Create Line Item in your Order
 ![line-item-add](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/line-item-add.jpg)
+
+
 
 3. Set Inventory sizes, which should follow line item of your site or provided the size by Hotmob.
 4. Set Type and Goal % of remaining impressions, Shall only set to Network or Sponsorship, depends on another line item on your site. 
 5. Set Start time and End time, We suggest start immediately and unlimited end time.
 ![line-item-set](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/line-item-set.jpg)
 
+
+
 6. Set Targeting for this Line Item, which Item should share the same inventory of your site with other DFP line items. You also can target to ad units, placements, your network’s inventory or both.
 ![line-item-set-ad-unit](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/line-item-set-ad-unit.jpg)
+
+
 
 7. Add a New Custom Creative in the Line Item you created.
 ![creative-add](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-add.jpg)
 ![creative-add-custom](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-add-custom.jpg)
 
+
+
 8. Paste below code to DFP Code snippet and change the ad code:
 Change `adcode` and `divId`, which shall be provided by Hotmob.
-
 ```html
 <script type='text/javascript'>
-
 	var hotmob_tag = window.parent.hotmob_tag || {};
 	hotmob_tag.cmd = hotmob_tag.cmd || [];
   
@@ -66,7 +74,6 @@ Change `adcode` and `divId`, which shall be provided by Hotmob.
 	var hmDiv = document.createElement('div');
 	hmDiv.id = divId;
 	hmDiv.style.margin = "0 auto";
-	
 	hotmob_tag.cmd.push(function() {
 		hotmob_tag.define(adCode, [[%%WIDTH%%, %%HEIGHT%%],[320, 50],[320, 100]] ,'banner',divId);
 		hotmob_tag.features.isSmartBanner(true); 
@@ -75,17 +82,18 @@ Change `adcode` and `divId`, which shall be provided by Hotmob.
 		
 		});
 	});
-
 	hotmob_tag.cmd.push(function() { 
 		thisIframe.parentNode.insertBefore(hmDiv, thisIframe);
 		hotmob_tag.display(divId); 
 	});
-	
 </script>
 ```
+
 9. Complete Name & Other Detail
 10. Set this creative not serve into a SafeFrame.
 ![creative-set](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-set.jpg)
+
+
 
 11. SAVE Creative.
 
