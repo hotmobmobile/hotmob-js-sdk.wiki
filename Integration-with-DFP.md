@@ -57,7 +57,7 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 
 8. Paste below code to DFP Code snippet and change the ad code:
 Change `adcode` and `divId`, which shall be provided by Hotmob.
-```html
+```HTML
 <script type='text/javascript'>
 	var hotmob_tag = window.parent.hotmob_tag || {};
 	hotmob_tag.cmd = hotmob_tag.cmd || [];
@@ -94,7 +94,7 @@ Change `adcode` and `divId`, which shall be provided by Hotmob.
 # FallBack Handle
 1. Prepare GFP Tag script as below and insert it between defineOnNoAdCallback() function.
 
-```HTML
+```JavaScript
 /** Code snippet **/
 hotmob_tag.callback.defineOnNoAdCallback(function(e){
 	googletag.cmd.push(function() {
