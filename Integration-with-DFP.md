@@ -93,6 +93,7 @@ Change `adcode` and `divId`, which shall be provided by Hotmob.
 
 # FallBack Handle
 1. Prepare GFP Tag script as below and insert it between defineOnNoAdCallback() function.
+
 ```HTML
 /** Code snippet **/
 hotmob_tag.callback.defineOnNoAdCallback(function(e){
@@ -117,6 +118,7 @@ hotmob_tag.callback.defineOnNoAdCallback(function(e){
 <div id='div-gpt-ad-xxxxxxxxxxx-0' style='height:250px; width:300px;'></div>
 /** Code snippet **/
 ```
+
 ![creative-fallback](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-fallback.jpg)
 
 
