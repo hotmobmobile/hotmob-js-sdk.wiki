@@ -73,6 +73,9 @@ Change `adcode` and `divId`, which shall be provided by Hotmob.
 		hotmob_tag.define(adCode, [[%%WIDTH%%, %%HEIGHT%%],[320, 50],[320, 100]] ,'banner',divId);
 		hotmob_tag.features.isSmartBanner(true); 
 		hotmob_tag.features.setSmartBannerMaxWidth(414);
+		if(hotmob_tag.features.setClickMacro){
+			hotmob_tag.features.setClickMacro("%%CLICK_URL_UNESC%%",true);
+		}
 		hotmob_tag.callback.defineOnNoAdCallback(function(e){
 		
 		});
@@ -87,7 +90,6 @@ Change `adcode` and `divId`, which shall be provided by Hotmob.
 9. Complete Name & Other Detail
 10. Set this creative not serve into a SafeFrame.
 ![creative-set](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-set.jpg)
-(Temporarily not support click macros with DFP, Please ignore the warning message)
 
 11. SAVE Creative.
 
