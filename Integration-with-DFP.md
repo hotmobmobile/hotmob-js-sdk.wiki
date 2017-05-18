@@ -96,15 +96,23 @@ Change `adcode` and `divId`, which shall be provided by Hotmob.
 # FallBack Handle
 1. Prepare GFP Tag script as below and insert it between defineOnNoAdCallback() function.
 
-```JavaScript
+```HTML
+<script type='text/javascript'>
+	function dfpPassback(hmbanner){
+		if(!hmbanner.deviceStopped){
+			googletag.cmd.push(function() {
+				googletag.defineSlot('/13648685/second_ad_unit', [%%WIDTH%%, %%HEIGHT%%], 'div-gpt-ad-12345678910-0').addService(googletag.pubads());
+				googletag.pubads().enableSingleRequest();
+				googletag.enableServices();
+			});
+			googletag.cmd.push(function() { googletag.display('div-gpt-ad-12345678910-0'); });
+		}
+	}
+</script>
+
 /** Code snippet **/
 hotmob_tag.callback.defineOnNoAdCallback(function(e){
-	googletag.cmd.push(function() {
-		googletag.defineSlot('/xxxxxxx/xxxxxxxxxxxxxxxxxxxx', [300, 250], 'div-gpt-ad-xxxxxxxxxxx-0').addService(googletag.pubads());
-		googletag.pubads().enableSingleRequest();
-		googletag.enableServices();
-	});
-	googletag.cmd.push(function() { googletag.display('div-gpt-ad-xxxxxxxxxxx-0'); });
+	dfpPassback(e);
 });
 /** Code snippet **/
 ```
@@ -117,7 +125,7 @@ hotmob_tag.callback.defineOnNoAdCallback(function(e){
 	var googletag = googletag || {};
 	googletag.cmd = googletag.cmd || [];
 </script>
-<div id='div-gpt-ad-xxxxxxxxxxx-0' style='height:250px; width:300px;'></div>
+<div id='div-gpt-ad-12345678910-0' style='height:250px; width:300px;'></div>
 /** Code snippet **/
 ```
 
