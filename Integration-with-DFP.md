@@ -52,7 +52,7 @@ This document describes the detail process of integrating the Hotmob Banner Ads 
 
 7. Add a New Custom Creative in the Line Item you created.
 ![creative-add](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-add.jpg)
-![creative-add-custom](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-add-custom.jpg)
+![creative-add-3rd](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/dfp/creative-add-3rd.jpg)
 
 
 8. Paste below code to DFP Code snippet and change the ad code:
