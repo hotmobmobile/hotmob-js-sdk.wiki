@@ -97,7 +97,7 @@ Change `adcode` and `divId`, which shall be provided by Hotmob.
 1. Prepare GFP Tag script as below and insert it between defineOnNoAdCallback() function.
 
 ```HTML
-/** Code snippet **/
+<!-- Code snippet -->
 <script type='text/javascript'>
 	function dfpPassback(hmbanner){
 		if(!hmbanner.deviceStopped){
@@ -109,9 +109,10 @@ Change `adcode` and `divId`, which shall be provided by Hotmob.
 			googletag.cmd.push(function() { googletag.display('div-gpt-ad-12345678910-0'); });
 		}
 	}
-/** Code snippet **/
 </script>
+<!-- Code snippet -->
 ```
+
 ```JavaScript
 /** Code snippet **/
 hotmob_tag.callback.defineOnNoAdCallback(function(e){
