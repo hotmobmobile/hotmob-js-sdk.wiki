@@ -12,7 +12,7 @@
     hm_ads.type = 'text/javascript';
     var useSSL = 'https:' == document.location.protocol;
     hm_ads.src = (useSSL ? 'https:' : 'http:') +
-      '//code.hot-mob.com/api/javascript/sdk4/hotmobtag_min.js&debug=1';
+      '//code.hot-mob.com/api/javascript/sdk4/hotmobtag_min.js?&debug=1';
     var node = document.getElementsByTagName('script')[0];
     node.parentNode.insertBefore(hm_ads, node);
   })();
