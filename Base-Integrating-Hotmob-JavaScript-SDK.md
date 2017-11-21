@@ -21,9 +21,9 @@
 # Debug Mode
 We suggest turn on the debug mode for the first implementation. Hotmob Tech Team will be more easy to know your integration Problem if there have any.
 
-You can follow below setting to change the parameter "debug" of script path to '0'
+You can follow below setting to change the parameter "debug" of script path to '1'
 ```
-'//code.hot-mob.com/api/javascript/sdk4/hotmobtag_min.js?&debug=0';
+'//code.hot-mob.com/api/javascript/sdk4/hotmobtag_min.js?&debug=1';
 ```
 
 # What’s next?
