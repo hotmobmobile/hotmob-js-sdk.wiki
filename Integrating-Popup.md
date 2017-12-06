@@ -2,7 +2,7 @@
 This document describes the detail process of integrating the Hotmob Popup Ads into your Website.
 
 # Preview
-![Preview](https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/popup.png)
+<img src="https://github.com/hotmobmobile/hotmob-js-sdk/blob/master/assets/popup.png" width="40%"/>
 
 # Prerequisites
 * Integrated Hotmob JavaScript SDK into your website. Click [Here](Base-Integrating-Hotmob-JavaScript-SDK) if you have not to do the base integration.
