@@ -34,13 +34,13 @@ After Integrated JavaScript SDK [base integration](Base-Integrating-Hotmob-JavaS
 
 ### `hotmob_tag.define(string adCode,Int[] sizeArrays,string adFormatType,string divID)`
 When this function call, SDK will start definition of The Banner.
- * `'ad_code_provided_by_hot_mob'` 
+ `'ad_code_provided_by_hot_mob'` 
   - is an `Ad Code`, the definition of connection with Hotmob Ads services.
- * `[[320, 50],[320,100]]` 
+ `[[320, 50],[320,100]]` 
   - is the definition of which size of banners are accepted.
- * `'banner'` 
+ `'banner'` 
   - is the definition of which format will be calling. The other two are [Bottom Banner](Integrating-Bottom-Banner) and [Popup](Integrating-Popup)
- * `'div-hotmob-ad-provide_by_hot_mob-0'` 
+ `'div-hotmob-ad-provide_by_hot_mob-0'` 
   - is a `Div Id`, the definition of the banner element position in your Website.
  
 If you do not have a `Ad Code` and `Div Id`, please contact Hotmob to obtain suitable ad code.
