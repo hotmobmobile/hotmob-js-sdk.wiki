@@ -49,9 +49,6 @@ The `'ad_code_provided_by_hot_mob'` and `'div-hotmob-ad-provide_by_hot_mob-0'` w
 ### `hotmob_tag.display(string divID)`
 When this function call, SDK will start the Request and Draw The Banner
 
-# SDK Flow
-![SDK_Base_Flow_Diagram](http://download.hot-mob.com/SDK%20Base%20Flow%20Diagram.png)
-
 # Definition of Callback Features
 
 [defineBeforeAdShowCallback(function)](#definebeforeadshowcallbackfunction) - This function will be called before send ads request.
@@ -62,9 +59,9 @@ When this function call, SDK will start the Request and Draw The Banner
 
 # Definition of Additional Features
 
-[isSmartBanner(boolean bool,Int width)](#issmartbannerboolean-boolint-width) - set the Banner type between [Fix Banner and Smart Banner](Fix-vs-Smart-vs-Responsive-Banners#fix-banner). [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/banner/image/hm_javascript_4_0_image_dynamic.html)
+[isSmartBanner(boolean bool,Int width)](#issmartbannerboolean-boolint-width) - set the Banner type between [Fix Banner and Smart Banner](Fix-vs-Smart-vs-Responsive-Banners#fix-banner). 
 
-[setSmartBannerMaxWidth(Int width)](#setsmartbannermaxwidthint-width) - set Banner Maximum Size for Smart Resize. [Example](http://wap.hotmobserver.com/javascript_v4_0/example_git/mobile/banner/features/hm_javascript_4_0_dynamic_smart_with_maxwidth.html)
+[setSmartBannerMaxWidth(Int width)](#setsmartbannermaxwidthint-width) - set Banner Maximum Size for Smart Resize. [Example](https://code.hot-mob.com/api/javascript/archive/4.5.3/github/example/mobile_banner.html)
 
 [setZIndex(Int zIndex)](#setzindexint-zindex) - set z-index layer for the Banner. 
 
@@ -73,6 +70,8 @@ When this function call, SDK will start the Request and Draw The Banner
 [setColdTimeSeconds(Int seconds)](#setcoldtimesecondsint-seconds) - set Cold Down Frequency by seconds.
 
 [setStopCallingOnOSs(String[] deviceOSs)](#setstopcallingonossstring-deviceoss) - set the Ads Calling Stop on different Device OS
+
+[isInArticle(boolean bool)](#isInArticle-bool) - set the Video Banner type between [In Article Video Banner and Normal Video Banner](https://code.hot-mob.com/api/javascript/archive/4.5.3/github/example/mobile_video_banner.html). 
 
 ## Callback Features
 
@@ -211,6 +210,18 @@ hotmob_tag.cmd.push(function() {
 hotmob_tag.cmd.push(function() {
         hotmob_tag.define('ad_code_provided_by_hot_mob', [[320, 50],[320,100]] ,'banner','div-hotmob-ad-provide_by_hot_mob-0');
         hotmob_tag.features.setStopCallingOnOSs(['android','windows']); //android,blackberry,ios,opera,iemobile,windows,macos,unix,linux,other
+});
+</script>
+```
+
+### `isInArticle(boolean bool)` 
+-  set the Video Banner type between [In Article Video Banner and Normal Video Banner](https://code.hot-mob.com/api/javascript/archive/4.5.3/github/example/mobile_video_banner.html). The default is false and it is Normal Video Banner.
+
+```html
+<script type='text/javascript'>
+hotmob_tag.cmd.push(function() {
+        hotmob_tag.define('ad_code_provided_by_hot_mob', [[320, 50],[320,100]] ,'banner','div-hotmob-ad-provide_by_hot_mob-0');
+        hotmob_tag.features.isInArticle(true);
 });
 </script>
 ```
