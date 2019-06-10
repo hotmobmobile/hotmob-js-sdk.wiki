@@ -71,6 +71,8 @@ When this function call, SDK will start the Request and Draw The Banner
 
 [setStopCallingOnOSs(String[] deviceOSs)](#setstopcallingonossstring-deviceoss) - set the Ads Calling Stop on different Device OS
 
+[setStopCallingOnBrowsers(String[] browsers)](#setstopcallingonbrowsersstring-browsers) - set the Ads Calling Stop on different Browser
+
 [isInArticle(boolean bool)](#isInArticle-bool) - set the Video Banner type between [In Article Video Banner and Normal Video Banner](https://code.hot-mob.com/api/javascript/archive/4.5.3/github/example/mobile_video_banner.html). 
 
 ## Callback Features
@@ -210,6 +212,18 @@ hotmob_tag.cmd.push(function() {
 hotmob_tag.cmd.push(function() {
         hotmob_tag.define('ad_code_provided_by_hot_mob', [[320, 50],[320,100]] ,'banner','div-hotmob-ad-provide_by_hot_mob-0');
         hotmob_tag.features.setStopCallingOnOSs(['android','windows']); //android,blackberry,ios,opera,iemobile,windows,macos,unix,linux,other
+});
+</script>
+```
+
+### `setStopCallingOnBrowsers(String[] browsers)` 
+- set the Ads Calling Stop on different Browsers, Allow `chrome, safari, firefox, opera, facebook, wechat, ie, dolphin, android (Android Browser)`
+
+```html
+<script type='text/javascript'>
+hotmob_tag.cmd.push(function() {
+        hotmob_tag.define('ad_code_provided_by_hot_mob', [[320, 50],[320,100]] ,'banner','div-hotmob-ad-provide_by_hot_mob-0');
+        hotmob_tag.features.setStopCallingOnBrowsers(['chrome','firefox'])	//chrome, safari, firefox, opera, facebook, wechat, ie, dolphin, android(Android Browser)
 });
 </script>
 ```
