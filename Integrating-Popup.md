@@ -79,6 +79,8 @@ When this function call, SDK will start the Request and Draw The Popup
 
 * [setStopCallingOnOSs(String[] deviceOSs)](#setstopcallingonossstring-deviceoss) - set the Ads Calling Stop on different Device OS
 
+[setStopCallingOnBrowsers(String[] browsers)](#setstopcallingonbrowsersstring-browsers) - set the Ads Calling Stop on different Browser
+
 ## Callback Features
 
 ### `defineBeforeAdShowCallback(function)`
@@ -278,6 +280,18 @@ hotmob_tag.cmd.push(function() {
 hotmob_tag.cmd.push(function() {
         hotmob_tag.define('ad_code_provided_by_hot_mob', [[320, 460],[320,320]] ,'popup','div-hotmob-ad-provide_by_hot_mob-0');
         hotmob_tag.features.setStopCallingOnOSs(['android','windows']); //android,blackberry,ios,opera,iemobile,windows,macos,unix,linux,other
+});
+</script>
+```
+
+### `setStopCallingOnBrowsers(String[] browsers)` 
+- set the Ads Calling Stop on different Browsers, Allow `chrome, safari, firefox, opera, facebook, wechat, ie, dolphin, android (Android Browser)`
+
+```html
+<script type='text/javascript'>
+hotmob_tag.cmd.push(function() {
+        hotmob_tag.define('ad_code_provided_by_hot_mob', [[320, 50],[320,100]] ,'banner','div-hotmob-ad-provide_by_hot_mob-0');
+        hotmob_tag.features.setStopCallingOnBrowsers(['chrome','firefox'])	//chrome, safari, firefox, opera, facebook, wechat, ie, dolphin, android(Android Browser)
 });
 </script>
 ```
