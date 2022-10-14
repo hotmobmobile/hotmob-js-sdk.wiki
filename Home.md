@@ -14,7 +14,7 @@
  * [Integrating Interscroller](Integrating-Interscroller)
 * [Integrating Popup](Integrating-Popup)
 * [Integrating Bottom Banner](Integrating-Bottom-Banner)
-* [Terminate Banner]()
+* [Terminate Banner](How-to-terminate-banner)
 
 # FAQ
 
